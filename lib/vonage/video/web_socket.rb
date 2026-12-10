@@ -21,7 +21,8 @@ module Vonage
     #       uri: 'wss://example.com/ws-endpoint',
     #       streams: ["8b732909-0a06-46a2-8ea8-074e64d43422"],
     #       headers: { property1: 'foo', property2: 'bar' },
-    #       audio_rate: 16000
+    #       audio_rate: 16000,
+    #       subscription_mode: all
     #     }
     #   )
     #
@@ -39,6 +40,7 @@ module Vonage
     # @option websocket [optional, Integer] :audio_rate A number representing the audio sampling rate in Hz
     #   - Must be one of: 8000, 16000, 24000
     # @option websocket [optional, Boolean] :bidirectional Whether to send audio data from the WebSocket connection to a stream published in the session.
+    # @option websocket [optional, String] :subscription_mode Controls which streams are subscribed to. Must be one of: "selected", "all", "none".
     # @option websocket [optional, Hash] :audio_transport The configuration for the audio transport over the WebSocket connection.
     # @option websocket[:audio_transport] [String] :transport (optional) The transport type for the audio data. Must be one of: "json", "binary".
     # @option websocket[:audio_transport] [String] :encoding (optional) The encoding type for the audio data. Required when transport is "json". Must be one of: "base64".

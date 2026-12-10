@@ -37,6 +37,7 @@ module Vonage
         'partial_captions',
         'status_callback_url',
         'audio_rate',
+        'subscription_mode',
         'phone_number',
         'hashed_phone_number',
         'max_age',

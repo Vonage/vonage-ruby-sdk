@@ -41,6 +41,7 @@ class Vonage::Video::WebSocketTest < Vonage::Test
         streams: ['stream1', 'stream2'],
         headers: { property1: 'foo', property2: 'bar' },
         audioRate: 16000,
+        subscriptionMode: 'selected',
         bidirectional: true,
         audioTransport: {
           transport: 'json',
@@ -64,6 +65,7 @@ class Vonage::Video::WebSocketTest < Vonage::Test
         streams: ['stream1', 'stream2'],
         headers: { property1: 'foo', property2: 'bar' },
         audio_rate: 16000,
+        subscription_mode: 'selected',
         bidirectional: true,
         audio_transport: {
           transport: 'json',
