@@ -1,6 +1,6 @@
 # 7.37.1
 
-* * Adds support for the `subscription_mode` param within an Audio Connector Websocket configuration in the Video API implementation. See [#368](https://github.com/Vonage/vonage-ruby-sdk/pull/368)
+* Adds support for the `subscription_mode` param within an Audio Connector Websocket configuration in the Video API implementation. See [#368](https://github.com/Vonage/vonage-ruby-sdk/pull/368)
 
 # 7.37.0
 
