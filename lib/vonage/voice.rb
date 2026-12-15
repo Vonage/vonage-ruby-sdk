@@ -17,7 +17,7 @@ module Vonage
     #   })
     #
     # @option params [required, Array<Hash>] :to
-    #   Connect to a Phone (PSTN) number, SIP Endpoint, Websocket, or VBC extension.
+    #   Connect to an App User, Phone (PSTN) number, SIP Endpoint, Websocket, or VBC extension.
     #   The `to` Hash can contain a number of different properties depending on the `type`.
     #   See the API reference for specific details.
     #
