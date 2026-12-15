@@ -1,3 +1,7 @@
+# 7.37.1
+
+* Adds support for the `subscription_mode` param within an Audio Connector Websocket configuration in the Video API implementation. See [#368](https://github.com/Vonage/vonage-ruby-sdk/pull/368)
+
 # 7.37.0
 
 * Adds support for the `email` channel in the Messages API implementation. See [#364](https://github.com/Vonage/vonage-ruby-sdk/pull/364)
